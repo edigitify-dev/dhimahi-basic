@@ -1,4 +1,4 @@
-// File: D:\Downloads\dhimahi-website\dhimahi\app\layout.js
+// File: D:\edigitify\Dhimahi-basic\app\layout.js
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
