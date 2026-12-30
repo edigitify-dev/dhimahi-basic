@@ -128,7 +128,7 @@ export default function Projects() {
         <section ref={root} id="projects" aria-label="Featured projects" className={`${font.className} relative bg-black text-[#f7f4ee]`} style={{ height: `${(END + 1) * 100}vh` }}>
             <div className="sticky top-0 h-lvh overflow-hidden">
                 {/* FashionNorsa: put the font file in public/fonts */}
-                <style>{`@font-face { font-family: FashionNorsa; src: url(/fonts/FashionNorsa.otf) format(opentype), url(/fonts/FashionNorsa.ttf) format(truetype); font-display: swap; }`}</style>
+                <style>{`@font-face { font-family: FashionNorsa; src: url(/fonts/FashionNorsa.ttf) format(truetype), url(/fonts/FashionNorsa.ttf) format(truetype); font-display: swap; }`}</style>
                 <div className={LAYER}><img className={`${IMG} scale-[1.15] opacity-[0.12] blur-[40px]`} src={src(PROJECTS[0].img)} alt="" /></div>
                 {THUMBS.map((name, i) => <img key={i} data-thumb className="absolute left-[46.5%] top-[44%] h-[12%] w-[7%] object-cover brightness-[0.45] max-md:left-[43%] max-md:w-[14%]" src={src(name)} alt="" />)}
                 <span data-word className={`${WORD} right-1/2`} aria-label="FEATURED">

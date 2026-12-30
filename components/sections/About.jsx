@@ -1,6 +1,9 @@
 "use client";
 import { useEffect, useRef } from "react";
+import { Marcellus } from "next/font/google";
 import { clamp } from "@/lib/math";
+
+const heading = Marcellus({ subsets: ["latin"], weight: "400" });
 
 // [picture, two heading lines, paragraph]
 const SLIDES = [
@@ -60,13 +63,12 @@ export default function About() {
 
     return (
         <section ref={root} id="about" className="relative h-[320vh] bg-green text-cream">
-            <style>{`@font-face { font-family: FashionNorsa; src: url(/fonts/FashionNorsa.ttf) format(truetype); font-display: swap; }`}</style>
             <div className="sticky top-0 grid h-svh items-center gap-[4vw] overflow-hidden px-[7vw] pb-[4vh] pt-24 md:grid-cols-[1.15fr_1fr]">
                 <div className="max-md:order-2">
                     <div className="grid">
                         {SLIDES.map(([name, title, text]) => (
                             <div key={name} data-slide className="[grid-area:1/1]">
-                                <h2 className="max-w-none text-[clamp(2.4rem,6vw,7rem)] font-normal leading-[1.08] [font-family:FashionNorsa,serif]">
+                                <h2 className={`${heading.className} max-w-none text-[clamp(2.4rem,6vw,7rem)] font-normal leading-[1.08]`}>
                                     {title.map((line) => (
                                         <span key={line} className="block overflow-hidden pb-[0.1em]"><span data-rise className="block origin-left whitespace-nowrap">{line}</span></span>
                                     ))}

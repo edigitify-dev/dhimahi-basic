@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { clamp } from "@/lib/math";
+import { Marcellus } from "next/font/google";
 
 // PLACEHOLDER CONTENT: replace with real client details before going live
 const STATS = [
@@ -20,7 +21,8 @@ const VOICES = [
     ["Updates were clear at every stage, so we never had to chase anyone.", "Sample client B", "Apartment buyer"],
     ["Our team noticed the daylight first. The office is a calmer place to work.", "Sample client C", "Commercial tenant"],
 ];
-const font = "font-normal [font-family:FashionNorsa,serif]";
+const heading = Marcellus({ subsets: ["latin"], weight: "400" });
+const font = `font-normal ${heading.className}`;
 const glide = "transition-all duration-1000 ease-[cubic-bezier(.2,.7,.2,1)] motion-reduce:transition-none";
 
 function useSeen() {
